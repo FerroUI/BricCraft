@@ -8,7 +8,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.99"
 license = "MIT"
-repository = "https://github.com/wieslawsoltes/BricCraft"
+repository = "https://github.com/FerroUI/BricCraft"
 
 [workspace.dependencies]
 # >>> FerroUI workspace dependencies (written by FerroUI/scripts/apps/sync-workspace.py from FerroUI/Cargo.toml; do not edit)

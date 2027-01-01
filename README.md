@@ -2,7 +2,7 @@
 
 **Small bricks. Endless possibilities.** A browser construction sandbox built in Rust with declarative FerroUI controls, Skia GPU shaders and reusable simulation crates.
 
-[Play BricCraft](https://wieslawsoltes.github.io/BricCraft/) · [Architecture](docs/architecture.md) · [Places and free roam](docs/maps.md) · [Map and model imports](crates/briccraft-import/README.md) · [Build status](https://github.com/wieslawsoltes/BricCraft/actions)
+[Play BricCraft](https://ferroui.com/BricCraft/) · [Architecture](docs/architecture.md) · [Places and free roam](docs/maps.md) · [Map and model imports](crates/briccraft-import/README.md) · [Build status](https://github.com/FerroUI/BricCraft/actions)
 
 ## Build a world, then bring it to life
 
@@ -192,7 +192,7 @@ reference images, CPU costs and limits; these are not hardware GPU frame-rate cl
 ## Build
 
 ```sh
-git clone --recurse-submodules https://github.com/wieslawsoltes/BricCraft.git
+git clone --recurse-submodules https://github.com/FerroUI/BricCraft.git
 cd BricCraft
 ```
 
@@ -208,7 +208,7 @@ CARGO_BUILD_JOBS=1 CARGO_PROFILE_BROWSER_CODEGEN_UNITS=8 bash scripts/build-brow
 python3 -m http.server 8080 --directory target/browser/briccraft-browser
 ```
 
-Open `http://localhost:8080`. The wrapper also builds the separate `wasm32-unknown-unknown` import engine. GitHub Actions builds both optimized WASM modules, exercises the shipped conversion ABI, runs the real Chrome/Skia game regressions and the framework smoke check, and publishes successful `main` builds to GitHub Pages.
+Open `http://localhost:8080`. The wrapper also builds the separate `wasm32-unknown-unknown` import engine. GitHub Actions builds both optimized WASM modules, exercises the shipped conversion ABI, runs the real Chrome/Skia game regressions and the framework smoke check, and publishes successful `main` builds to GitHub Pages at <https://ferroui.com/BricCraft/>.
 
 ```sh
 cargo test --locked -p briccraft-parts -p briccraft-world -p briccraft-mechanics \
