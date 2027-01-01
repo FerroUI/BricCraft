@@ -61,7 +61,10 @@ export async function checkMapPicker({page,state,command,wait,current,out}) {
         const local=[Math.floor(width*0.38),Math.floor(height*0.42)];
         const expected=geographicAt(map,local);
         let before=(await state()).rendering.frames;
+        // Arriving tiles paint frames too: wait for the click to change the selection, then for a frame.
+        const unselected=JSON.stringify(map.selected);
         await page.click(x+local[0],y+local[1]);
+        await wait(`JSON.stringify(${pickerState}.selected) !== ${JSON.stringify(unselected)}`);
         await paint(before);
         map=await picker();
         assert(distance(map.selected,expected)<0.00002,

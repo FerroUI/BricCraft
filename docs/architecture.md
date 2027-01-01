@@ -333,6 +333,11 @@ The host stores Rust's JSON string unchanged: roundtripping through JavaScript n
 would lose global coordinates and seeds beyond 2^53. World identity changes happen in
 Rust, while separate copies and reversible archiving operate on independent records.
 
+Browser saves, saved designs and preferences belong to the origin of the site. The site moved
+from `https://wieslawsoltes.github.io/BricCraft/` to `https://ferroui.com/BricCraft/`, so worlds
+saved at the old address do not appear at the new one. An exported `.briccraft` file opens at
+either address.
+
 ## Current boundaries
 
 This release implements a creative construction sandbox with horizontally streamed worlds.
